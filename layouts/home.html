@@ -13,10 +13,13 @@
   {{- end }}
 </div>
 
-{{- with .Params.now }}
-<section class="band" id="now">
-  <h2 class="label">Now</h2>
-  <div class="band-body"><p class="lead">{{ . | markdownify }}</p></div>
+{{- if or .Params.what .Content }}
+<section class="band" id="what">
+  <h2 class="label">What I do</h2>
+  <div class="band-body">
+    {{- with .Params.what }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+    {{- with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  </div>
 </section>
 {{- end }}
 
