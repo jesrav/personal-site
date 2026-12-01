@@ -31,6 +31,9 @@ menu:
     - name: Articles
       pageRef: /articles
       weight: 20
+    - name: Contact
+      url: "#contact"
+      weight: 30
 
 markup:
   highlight:
