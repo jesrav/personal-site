@@ -70,6 +70,8 @@ img { max-width: 100%; height: auto; }
 .band-body > .lead:only-child { margin: 0; }
 .project + .project { margin-top: 72px; padding-top: 56px; border-top: 1px solid var(--hairline); }
 .project h3 { font-size: 40px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.1; }
+.quote + .quote { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--hairline); }
+.quote figcaption { margin-top: 16px; color: var(--grey); }
 .lead { font-size: 22px; line-height: 1.45; margin: 18px 0 22px; }
 .big { font-size: 22px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.45; overflow-wrap: anywhere; }
 
